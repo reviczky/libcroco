@@ -603,8 +603,12 @@ nth_of_type_pseudo_class_handler (CRSelEng *const a_this,
         cur_node = get_first_child_element_node (node_iface, parent);
 
         while (cur_node) {
-                // check if type match
-                if (!strcmp(node_iface->getLocalName(cur_node), a_sel->content.pseudo->sel_name->stryng->str))
+                // check if type match (or if type not given)
+                // This is wrong but the best we can do without
+                // keeping track of types (if sel_name is missing,
+                // nth_of_type applies to all types, but separately).
+                if (!a_sel->content.pseudo->sel_name ||
+                    !strcmp(node_iface->getLocalName(cur_node), a_sel->content.pseudo->sel_name->stryng->str))
                         ++child;
                 if (cur_node == a_node) {
                         found = TRUE;
