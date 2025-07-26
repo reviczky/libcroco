@@ -738,7 +738,9 @@ nth_last_of_type_pseudo_class_handler (CRSelEng *const a_this,
         cur_node = get_first_child_element_node (node_iface, parent);
 
         while (cur_node) {
-                if (!strcmp(node_iface->getLocalName(cur_node), a_sel->content.pseudo->sel_name->stryng->str))
+                // See comment in nth_of_type_pseudo_class_handler().
+                if (!a_sel->content.pseudo->sel_name ||
+                    !strcmp(node_iface->getLocalName(cur_node), a_sel->content.pseudo->sel_name->stryng->str))
                         ++m;
                 if (cur_node == a_node) {
                         found = TRUE;
