@@ -190,6 +190,10 @@ cr_num_to_string (CRNum const * a_this)
                 tmp_char2 = (guchar *) "grad";
                 break;
 
+        case NUM_ANGLE_TURN:
+                tmp_char2 = (guchar *) "turn";
+                break;
+
         case NUM_TIME_MS:
                 tmp_char2 = (guchar *) "ms";
                 break;

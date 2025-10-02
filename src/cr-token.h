@@ -87,6 +87,7 @@ enum CRTokenExtraType
         ANGLE_DEG_ET,
         ANGLE_RAD_ET,
         ANGLE_GRAD_ET,
+        ANGLE_TURN_ET,
         TIME_MS_ET,
         TIME_S_ET,
         FREQ_HZ_ET,

@@ -2500,6 +2500,15 @@ cr_tknzr_get_next_token (CRTknzr * a_this, CRToken ** a_tk)
                                                 (token, num, ANGLE_GRAD_ET);
                                         num = NULL;
                                         SKIP_CHARS (a_this, 4);
+                                } else if (next_bytes[0] == 't'
+                                           && next_bytes[1] == 'u'
+                                           && next_bytes[2] == 'r'
+                                           && next_bytes[3] == 'n') {
+                                        num->type = NUM_ANGLE_TURN;
+                                        status = cr_token_set_angle
+                                                (token, num, ANGLE_TURN_ET);
+                                        num = NULL;
+                                        SKIP_CHARS (a_this, 4);
                                 } else if (next_bytes[0] == 'm'
                                            && next_bytes[1] == 's') {
                                         num->type = NUM_TIME_MS;

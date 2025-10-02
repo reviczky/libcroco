@@ -66,6 +66,7 @@ enum CRNumType
         NUM_ANGLE_DEG,
         NUM_ANGLE_RAD,
         NUM_ANGLE_GRAD,
+        NUM_ANGLE_TURN,
         NUM_TIME_MS,
         NUM_TIME_S,
         NUM_FREQ_HZ,
