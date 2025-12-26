@@ -1,8 +1,8 @@
-cmake_minimum_required(VERSION 3.6)
+cmake_minimum_required(VERSION 3.12)
 
 project(libcroco LANGUAGES C)
 
-if (CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
     set(LIBCROCO_STANDALONE TRUE)
 endif()
 
@@ -26,7 +26,7 @@ add_subdirectory(src)
 
 option(LIBCROCO_TESTING "Build tests" "${LIBCROCO_STANDALONE}")
 
-if (LIBCROCO_TESTING)
+if(LIBCROCO_TESTING)
     enable_testing()
     add_subdirectory(csslint)
     add_subdirectory(tests)

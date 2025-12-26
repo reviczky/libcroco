@@ -11,5 +11,5 @@ xml/css rendering engine.
 
 This is a fork of the original
 [Gnome libcroco](https://gitlab.gnome.org/Archive/libcroco)
-project, which was discontinued. It's sole purpose is to be used with
+project, which was discontinued. Its sole purpose is to be used with
 [Inkscape](https://gitlab.com/inkscape/inkscape).
